@@ -49,7 +49,7 @@ def dashboard(output, reports, detail):
         buttons.append(f'<button aria-pressed="{str(index == 0).lower()}" onclick="show({index})">{escape(name)}</button>')
         charts = []
         for position, figure in enumerate(figures):
-            figure.update_layout(template="plotly_white", font_color="#183249", height=360,
+            figure.update_layout(template="plotly_white", font_color="#183249", height=360, title_font_size=16,
                                  colorway=["#087f74", "#eb8c40", "#385c94"])
             figure.for_each_xaxis(lambda axis: axis.update(title_text={"close_value": "Won deal value (USD)", "engagement_quarter": "Engagement quarter"}.get(axis.title.text, "")))
             figure.for_each_yaxis(lambda axis: axis.update(title_text={"won_revenue": "USD", "win_rate_pct": "% of closed deals", "cycle_days": "Days"}.get(axis.title.text, "")))
@@ -65,7 +65,8 @@ def dashboard(output, reports, detail):
 *{{box-sizing:border-box}}body{{margin:0;background:#edf3f7;color:#183249;font:16px system-ui}}
 header{{background:#16344a;color:white;padding:30px max(5vw,18px)}}h1{{margin:0}}
 main{{max-width:1440px;margin:auto;padding:24px 5vw}}.grid,.cards{{display:grid;gap:14px}}
-.grid{{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}}
+.grid{{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){{.grid{{grid-template-columns:minmax(0,1fr)}}}}
 .cards{{grid-template-columns:repeat(auto-fit,minmax(155px,1fr));margin:20px 0}}
 .card, .grid>div{{background:white;border-radius:12px;padding:14px;min-width:0}}
 strong{{display:block;font-size:27px;margin-top:4px}}

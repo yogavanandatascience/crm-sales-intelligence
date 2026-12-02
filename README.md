@@ -4,6 +4,8 @@ Independent analytics portfolio project for the fictional MavenTech hardware bus
 
 ![Executive dashboard with verified CRM KPIs and quarterly trends](docs/dashboard_preview.png)
 
+[Sales team screenshot](docs/dashboard-sales-team.png) · [Pipeline and opportunities screenshot](docs/dashboard-pipeline.png)
+
 [View the sales-cycle and deal-size statistical chart](docs/sales_distributions.png).
 
 The extract contains **8,800 opportunities**, with **$10,005,534 in won deal value** and a **63.15% closed-deal win rate**. Q4 won value fell **6.03%** from Q3. The median sales cycle was **57 days for wins** and **14 days for losses**. See the [executive report](docs/executive_report.md) for segment findings and management actions.
@@ -62,7 +64,7 @@ unzip -n data/raw/maven-crm.zip -d data/raw
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-Expected archive SHA-256 is `f7d1a04f2651dd8c0a2d01d2e9c161438983dde01db47c3d8ba6e774012d01a1`. For a manual download, place `accounts.csv`, `products.csv`, `sales_teams.csv`, `sales_pipeline.csv`, and `data_dictionary.csv` directly in `data/raw/`.
+Verify that the archive SHA-256 matches `f7d1a04f2651dd8c0a2d01d2e9c161438983dde01db47c3d8ba6e774012d01a1` before extracting. If you already have the five source files, skip the download and place `accounts.csv`, `products.csv`, `sales_teams.csv`, `sales_pipeline.csv`, and `data_dictionary.csv` directly in `data/raw/`.
 
 ## Review the outputs
 
