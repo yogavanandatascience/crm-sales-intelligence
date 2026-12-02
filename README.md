@@ -2,7 +2,9 @@
 
 Independent analytics portfolio project for the fictional MavenTech hardware business. The project helps sales managers review closed-deal performance, compare sales teams and products, and identify segments for follow-up.
 
-![Won deal sizes and sales cycle by outcome](docs/sales_distributions.png)
+![Executive dashboard with verified CRM KPIs and quarterly trends](docs/dashboard_preview.png)
+
+[View the sales-cycle and deal-size statistical chart](docs/sales_distributions.png).
 
 The extract contains **8,800 opportunities**, with **$10,005,534 in won deal value** and a **63.15% closed-deal win rate**. Q4 won value fell **6.03%** from Q3. The median sales cycle was **57 days for wins** and **14 days for losses**. See the [executive report](docs/executive_report.md) for segment findings and management actions.
 
